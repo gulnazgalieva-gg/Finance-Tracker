@@ -1,0 +1,83 @@
+.transaction-form__form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+.transaction-form__header {
+    margin-bottom: 24px;
+}
+
+.transaction-form__header h2 {
+    margin: 0;
+    color: var(--color-text);
+    font-size: 22px;
+    font-weight: 600;
+}
+.transaction-form {
+    padding: 32px;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+}
+
+.transaction-form__field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.transaction-form__field label {
+    color: var(--color-text);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.transaction-form__field input,
+.transaction-form__field select {
+    width: 100%;
+    padding: 12px 12px;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    color: var(--color-text);
+    font-size: 15px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.transaction-form__field input:focus,
+.transaction-form__field select:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(99, 91, 255, 0.12);
+}
+
+.transaction-form__button {
+    width: 100%;
+    padding: 14px 16px;
+    background: linear-gradient(90deg, #287ae7, #9ad7f8);
+    border: none;
+    border-radius: var(--radius-md);
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+.transaction-form__button:hover {
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-sm);
+}
+.transaction-form__button:active {
+    transform: translateY(1px);
+}
+.transaction-form__actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-self: end;
+}
+.transaction-form__button--cancel {
+    background: transparent;
+    color: var(--color-text);
+    border: 1px solid var(--color-border);
+}

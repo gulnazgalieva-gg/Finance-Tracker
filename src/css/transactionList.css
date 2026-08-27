@@ -1,0 +1,18 @@
+.transaction-list{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+.transaction-list__section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.transaction-list__title {
+    margin: 0 0 8px 8px;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--color-text);
+    border-bottom: 1px solid var(--color-border);
+}

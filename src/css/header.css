@@ -1,0 +1,19 @@
+.header {
+    background-color: #fff;
+    padding: 22px;
+    border-radius: 22px;
+    box-shadow:
+                0 10px 30px rgba(35, 30, 70, 0.06),
+                0 2px 8px rgba(35, 30, 70, 0.03);
+}
+
+.header__title {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.2;
+    background: linear-gradient(90deg, #5879a4, #fff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}

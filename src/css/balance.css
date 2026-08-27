@@ -1,0 +1,160 @@
+.balance {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.balance__card {
+    position: relative;
+    overflow: hidden;
+    min-height: 150px;
+    padding: 32px;
+    border-radius: 22px;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    background: #ffffff;
+    box-shadow:
+        0 10px 30px rgba(35, 30, 70, 0.06),
+        0 2px 8px rgba(35, 30, 70, 0.03);
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+.balance__card:hover {
+    transform: translateY(-4px);
+    box-shadow:
+        0 16px 35px rgba(35, 30, 70, 0.1),
+        0 4px 12px rgba(35, 30, 70, 0.05);
+}
+
+.income-card {
+    background:
+        linear-gradient(135deg,
+            #d9fff5 0%,
+            #effdf9 55%,
+            #ffffff 100%);
+    border-color: #c9f4e9;
+}
+
+.expense-card {
+    background:
+        linear-gradient(135deg,
+            #ffe0e4 0%,
+            #fff3f4 55%,
+            #ffffff 100%);
+    border-color: #ffd2d8;
+}
+
+.balance-card {
+    background:
+        linear-gradient(135deg,
+            #d9f3ff 0%,
+            #eefaff 55%,
+            #ffffff 100%);
+    border-color: #cfeeff;
+}
+
+.balance__icon {
+    position: relative;
+    z-index: 2;
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    border-radius: 50%;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+
+.income-card .balance__icon {
+    background: #d1f8eb;
+    color: #10b981;
+}
+
+
+
+.expense-card .balance__icon {
+    background: #ffe1e6;
+    color: #ef4444;
+}
+
+
+
+.balance-card .balance__icon {
+    background: #dcefff;
+    color: #3b82f6;
+}
+
+
+.balance__content {
+    position: relative;
+    z-index: 2;
+}
+
+
+.balance__label {
+    margin: 0 0 8px;
+    color: #65677d;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+
+.balance__amount {
+    margin: 0;
+    color: #151733;
+    font-size: 34px;
+    font-weight: 750;
+    letter-spacing: -1px;
+}
+
+
+
+.balance__trend {
+    margin: 12px 0 0;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+.income-trend {
+    color: #10b981;
+}
+
+
+.expense-trend {
+    color: #ef4444;
+}
+
+
+.balance-trend {
+    color: #3b82f6;
+}
+
+.balance__decoration {
+    position: absolute;
+    right: -45px;
+    bottom: -80px;
+    width: 280px;
+    height: 150px;
+    border-radius: 50% 50% 0 0;
+    transform: rotate(-12deg);
+    opacity: 0.75;
+    z-index: 1;
+}
+
+.income-card .balance__decoration {
+    background: #c8f5e8;
+}
+
+.expense-card .balance__decoration {
+    background: #ffdce1;
+}
+
+.balance-card .balance__decoration {
+    background: #d8effc;
+}
